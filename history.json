@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261022-210807",
-      "format": "short",
-      "template": "mom_logic",
-      "topic": "the food truck",
-      "title": "Dex tries to run a sketchy neighborhood food truck 😭",
-      "date": "2026-10-22 21:11"
-    },
-    {
       "id": "short_20261023-140821",
       "format": "short",
       "template": "rules_of",
@@ -959,6 +951,14 @@
       "topic": "a trivia night",
       "title": "Dex Got Caught Cheating At Family Trivia Night 😭",
       "date": "2026-11-28 21:08"
+    },
+    {
+      "id": "short_20261129-140808",
+      "format": "short",
+      "template": "rules_of",
+      "topic": "the self checkout",
+      "title": "Dex and Big Tony fail the self checkout challenge 😭",
+      "date": "2026-11-29 14:48"
     }
   ],
   "bank_used": [
