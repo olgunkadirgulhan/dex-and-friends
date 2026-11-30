@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261023-210957",
-      "format": "short",
-      "template": "rules_of",
-      "topic": "the self checkout",
-      "title": "Dex learns the unspoken rules of self checkout 😭",
-      "date": "2026-10-23 21:17"
-    },
-    {
       "id": "short_20261024-140944",
       "format": "short",
       "template": "plot_twist",
@@ -959,6 +951,14 @@
       "topic": "passport photo day",
       "title": "Dex’s passport photo looks like a fugitive's mugshot 😭",
       "date": "2026-11-29 21:13"
+    },
+    {
+      "id": "short_20261130-140814",
+      "format": "short",
+      "template": "types_of_people",
+      "topic": "phone addiction",
+      "title": "Types of phone addicts we all deal with 😭",
+      "date": "2026-11-30 14:31"
     }
   ],
   "bank_used": [
