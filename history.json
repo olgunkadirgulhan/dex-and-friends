@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261025-140831",
-      "format": "short",
-      "template": "types_of_people",
-      "topic": "returning something to the store",
-      "title": "Dex tries to return a half eaten sandwich to the store 😭",
-      "date": "2026-10-25 14:17"
-    },
-    {
       "id": "short_20261025-180803",
       "format": "short",
       "template": "expectation_reality",
@@ -959,6 +951,14 @@
       "topic": "When your accent slips out",
       "title": "Dex’s fake British accent gets exposed by Mama Rose 😭",
       "date": "2026-12-01 18:16"
+    },
+    {
+      "id": "short_20261201-210808",
+      "format": "short",
+      "template": "mom_logic",
+      "topic": "traffic",
+      "title": "Mama Rose’s House Traffic Rules Are Out Of Control 😭",
+      "date": "2026-12-01 21:23"
     }
   ],
   "bank_used": [
