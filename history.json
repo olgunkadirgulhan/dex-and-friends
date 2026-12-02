@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261025-180803",
-      "format": "short",
-      "template": "expectation_reality",
-      "topic": "the neighbor's Halloween decorations",
-      "title": "Dex Tries To Steal Big Tony's Halloween Candy 🎃",
-      "date": "2026-10-25 18:20"
-    },
-    {
       "id": "short_20261025-212401",
       "format": "short",
       "template": "plot_twist",
@@ -959,6 +951,14 @@
       "topic": "traffic",
       "title": "Mama Rose’s House Traffic Rules Are Out Of Control 😭",
       "date": "2026-12-01 21:23"
+    },
+    {
+      "id": "short_20261202-141501",
+      "format": "short",
+      "template": "expectation_reality",
+      "topic": "Types of people at a sleepover",
+      "title": "Big Tony charges Dex a massive fee for the sleepover 😭",
+      "date": "2026-12-02 14:32"
     }
   ],
   "bank_used": [
