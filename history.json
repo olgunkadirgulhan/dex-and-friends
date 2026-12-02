@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261025-212401",
-      "format": "short",
-      "template": "plot_twist",
-      "topic": "paying rent",
-      "title": "Dex tries paying rent with exposure until Pip steps in 😭",
-      "date": "2026-10-25 21:29"
-    },
-    {
       "id": "short_20261026-143814",
       "format": "short",
       "template": "expectation_reality",
@@ -959,6 +951,14 @@
       "topic": "Types of people at a sleepover",
       "title": "Big Tony charges Dex a massive fee for the sleepover 😭",
       "date": "2026-12-02 14:32"
+    },
+    {
+      "id": "short_20261202-180802",
+      "format": "short",
+      "template": "mom_logic",
+      "topic": "online shopping",
+      "title": "Mom's Absurd Online Shopping Rule 😭",
+      "date": "2026-12-02 18:10"
     }
   ],
   "bank_used": [
