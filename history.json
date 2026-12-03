@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261026-180803",
-      "format": "short",
-      "template": "expectation_reality",
-      "topic": "a karaoke night",
-      "title": "Big Tony's Genius Karaoke Business Strategy 🎤",
-      "date": "2026-10-26 18:11"
-    },
-    {
       "id": "short_20261026-210826",
       "format": "short",
       "template": "rules_of",
@@ -959,6 +951,14 @@
       "topic": "a wedding",
       "title": "Dex tries to marry a box of pizza for free food 🍕",
       "date": "2026-12-03 14:21"
+    },
+    {
+      "id": "short_20261203-180905",
+      "format": "short",
+      "template": "rules_of",
+      "topic": "a team-building day",
+      "title": "Unspoken rules of corporate team building 😭",
+      "date": "2026-12-03 18:17"
     }
   ],
   "bank_used": [
