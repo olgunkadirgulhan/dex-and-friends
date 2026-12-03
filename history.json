@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261026-160811",
-      "format": "short",
-      "template": "rules_of",
-      "topic": "the first day at a new job",
-      "title": "Dex learns the unspoken rules of his new job 😭",
-      "date": "2026-10-26 16:12"
-    },
-    {
       "id": "short_20261026-180803",
       "format": "short",
       "template": "expectation_reality",
@@ -959,6 +951,14 @@
       "topic": "the night before an exam",
       "title": "Dex Studied the Entire Wrong Subject All Night 😭",
       "date": "2026-12-02 21:12"
+    },
+    {
+      "id": "short_20261203-140839",
+      "format": "short",
+      "template": "plot_twist",
+      "topic": "a wedding",
+      "title": "Dex tries to marry a box of pizza for free food 🍕",
+      "date": "2026-12-03 14:21"
     }
   ],
   "bank_used": [
