@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261027-140809",
-      "format": "short",
-      "template": "plot_twist",
-      "topic": "a haunted house",
-      "title": "Big Tony's haunted house deal backfires completely 😭",
-      "date": "2026-10-27 14:20"
-    },
-    {
       "id": "short_20261027-180909",
       "format": "short",
       "template": "mom_logic",
@@ -959,6 +951,14 @@
       "topic": "getting help with homework from mom",
       "title": "Dex tried hiring Pip to do his math homework 😭",
       "date": "2026-12-03 21:22"
+    },
+    {
+      "id": "short_20261204-140810",
+      "format": "short",
+      "template": "expectation_reality",
+      "topic": "working from home",
+      "title": "Dex tried automating his new work from home job 😭",
+      "date": "2026-12-04 14:23"
     }
   ],
   "bank_used": [
