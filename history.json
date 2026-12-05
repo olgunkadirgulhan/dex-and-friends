@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261029-141203",
-      "format": "short",
-      "template": "sibling_war",
-      "topic": "Different types of students in class",
-      "title": "Dex and Pip Argue Over Class Stereotypes 😭",
-      "date": "2026-10-29 14:38"
-    },
-    {
       "id": "short_20261029-180831",
       "format": "short",
       "template": "rules_of",
@@ -959,6 +951,14 @@
       "topic": "a restaurant bill",
       "title": "Dex Tried Forcing the Audience to Pay the Bill 😭",
       "date": "2026-12-05 19:19"
+    },
+    {
+      "id": "short_20261205-210811",
+      "format": "short",
+      "template": "types_of_people",
+      "topic": "the dentist",
+      "title": "Types of people you always meet at the dentist 😭",
+      "date": "2026-12-05 21:10"
     }
   ],
   "bank_used": [
