@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261028-180810",
-      "format": "short",
-      "template": "types_of_people",
-      "topic": "cleaning the room",
-      "title": "Dex's 'low-profile storage' strategy backfires completely 😭",
-      "date": "2026-10-28 18:24"
-    },
-    {
       "id": "short_20261028-210814",
       "format": "short",
       "template": "caught",
@@ -959,6 +951,14 @@
       "topic": "the gym",
       "title": "Types of people you always run into at the gym 😭",
       "date": "2026-12-05 14:24"
+    },
+    {
+      "id": "long_20261205-170815",
+      "format": "long",
+      "template": "dex_types_episode",
+      "topic": "leftovers in the fridge",
+      "title": "Dex Ate The Wrong Fridge Leftovers 😭",
+      "date": "2026-12-05 17:30"
     }
   ],
   "bank_used": [
