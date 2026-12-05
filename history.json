@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261028-210814",
-      "format": "short",
-      "template": "caught",
-      "topic": "a fire drill",
-      "title": "Dex Pulled The Fire Alarm To Escape Work 😭",
-      "date": "2026-10-28 21:10"
-    },
-    {
       "id": "short_20261029-141203",
       "format": "short",
       "template": "sibling_war",
@@ -959,6 +951,14 @@
       "topic": "leftovers in the fridge",
       "title": "Dex Ate The Wrong Fridge Leftovers 😭",
       "date": "2026-12-05 17:30"
+    },
+    {
+      "id": "short_20261205-190802",
+      "format": "short",
+      "template": "rules_of",
+      "topic": "a restaurant bill",
+      "title": "Dex Tried Forcing the Audience to Pay the Bill 😭",
+      "date": "2026-12-05 19:19"
     }
   ],
   "bank_used": [
