@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261029-210824",
-      "format": "short",
-      "template": "caught",
-      "topic": "Running late for school",
-      "title": "Dex tries to skip school with a fake fever 😭",
-      "date": "2026-10-29 21:11"
-    },
-    {
       "id": "short_20261030-141024",
       "format": "short",
       "template": "plot_twist",
@@ -959,6 +951,14 @@
       "topic": "meeting the girlfriend's parents",
       "title": "Dex Tries To Impress Nia's Dad With Fake Jobs 😭",
       "date": "2026-12-06 15:05"
+    },
+    {
+      "id": "short_20261206-180814",
+      "format": "short",
+      "template": "mom_logic",
+      "topic": "learning to drive",
+      "title": "Mama Rose's Couch Driving Test Is Out Of Control 😭",
+      "date": "2026-12-06 18:09"
     }
   ],
   "bank_used": [
