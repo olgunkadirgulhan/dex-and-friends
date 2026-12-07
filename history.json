@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261030-180839",
-      "format": "short",
-      "template": "types_of_people",
-      "topic": "Types of people after high school",
-      "title": "Dex learns that post-grad life is just a slipper-dodging marathon 😭",
-      "date": "2026-10-30 18:11"
-    },
-    {
       "id": "short_20261030-210813",
       "format": "short",
       "template": "caught",
@@ -959,6 +951,14 @@
       "topic": "Types of people on Halloween",
       "title": "Dex tries to scam Halloween and gets the slipper 😭",
       "date": "2026-12-06 21:16"
+    },
+    {
+      "id": "short_20261207-140812",
+      "format": "short",
+      "template": "expectation_reality",
+      "topic": "a broken vase",
+      "title": "Dex Tried Fixing Mom's Broken Vase 😭",
+      "date": "2026-12-07 14:15"
     }
   ],
   "bank_used": [
