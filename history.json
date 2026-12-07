@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261031-140810",
-      "format": "short",
-      "template": "sibling_war",
-      "topic": "a work trip",
-      "title": "Dex's Elite Business Trip Gets Exposed 😭",
-      "date": "2026-10-31 14:10"
-    },
-    {
       "id": "long_20261031-170815",
       "format": "long",
       "template": "dex_types_episode",
@@ -959,6 +951,14 @@
       "topic": "Mom leaving you alone in grocery line",
       "title": "When mom leaves you in the grocery line 😭",
       "date": "2026-12-07 18:15"
+    },
+    {
+      "id": "short_20261207-210916",
+      "format": "short",
+      "template": "plot_twist",
+      "topic": "the first day at a new job",
+      "title": "Dex's high-paying security job has a painful catch 😭",
+      "date": "2026-12-07 21:18"
     }
   ],
   "bank_used": [
