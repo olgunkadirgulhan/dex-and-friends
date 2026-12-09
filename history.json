@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261101-140911",
-      "format": "short",
-      "template": "sibling_war",
-      "topic": "vacation",
-      "title": "Dex and Pip Fight Over the Vacation Window Seat 😭",
-      "date": "2026-11-01 14:20"
-    },
-    {
       "id": "short_20261101-181014",
       "format": "short",
       "template": "rules_of",
@@ -959,12 +951,21 @@
       "topic": "Acting awkward around your crush",
       "title": "Pip blackmails Dex over his awkward crush moment 😭",
       "date": "2026-12-08 21:10"
+    },
+    {
+      "id": "short_20261209-140835",
+      "format": "short",
+      "template": "plot_twist",
+      "topic": "first job",
+      "title": "Late to work... from upstairs? 💀",
+      "date": "2026-12-09 14:17"
     }
   ],
   "bank_used": [
     "bank_001_birthday_cake",
     "bank_002_abs_by_friday",
     "bank_003_fridge_door",
-    "bank_004_wedding_types"
+    "bank_004_wedding_types",
+    "bank_005_stair_traffic"
   ]
 }
