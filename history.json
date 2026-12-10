@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261102-211017",
-      "format": "short",
-      "template": "rules_of",
-      "topic": "When your mom helps with homework",
-      "title": "Mama Rose's Homework Help is a Literal Survival Sport 😭",
-      "date": "2026-11-02 21:17"
-    },
-    {
       "id": "short_20261103-140847",
       "format": "short",
       "template": "plot_twist",
@@ -959,6 +951,14 @@
       "topic": "the TV remote",
       "title": "Mama Rose's Absurd 50-Click Remote Control Rule 😭",
       "date": "2026-12-10 18:13"
+    },
+    {
+      "id": "short_20261210-210915",
+      "format": "short",
+      "template": "caught",
+      "topic": "babysitting Pip",
+      "title": "Dex tried making a profit off babysitting Pip 😭",
+      "date": "2026-12-10 21:13"
     }
   ],
   "bank_used": [
