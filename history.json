@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261102-190828",
-      "format": "short",
-      "template": "caught",
-      "topic": "a new puppy",
-      "title": "Dex's new puppy is actually a dumpster diver 😭",
-      "date": "2026-11-02 19:11"
-    },
-    {
       "id": "short_20261102-211017",
       "format": "short",
       "template": "rules_of",
@@ -959,6 +951,14 @@
       "topic": "the office kitchen",
       "title": "Dex broke every office kitchen rule and got fired 😭",
       "date": "2026-12-10 14:12"
+    },
+    {
+      "id": "short_20261210-180805",
+      "format": "short",
+      "template": "mom_logic",
+      "topic": "the TV remote",
+      "title": "Mama Rose's Absurd 50-Click Remote Control Rule 😭",
+      "date": "2026-12-10 18:13"
     }
   ],
   "bank_used": [
