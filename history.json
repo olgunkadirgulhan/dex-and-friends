@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261103-180838",
-      "format": "short",
-      "template": "rules_of",
-      "topic": "a video game",
-      "title": "Dex learns the true rules of modern video games 🎮",
-      "date": "2026-11-03 18:14"
-    },
-    {
       "id": "short_20261103-210818",
       "format": "short",
       "template": "types_of_people",
@@ -959,6 +951,14 @@
       "topic": "a performance review",
       "title": "Dex Blackmails Big Tony For An Insane Promotion 😭",
       "date": "2026-12-11 14:14"
+    },
+    {
+      "id": "short_20261211-180902",
+      "format": "short",
+      "template": "expectation_reality",
+      "topic": "trying to survive mom's bad mood",
+      "title": "Dex Tried Flattering Mama Rose In A Bad Mood 😭",
+      "date": "2026-12-11 18:13"
     }
   ],
   "bank_used": [
