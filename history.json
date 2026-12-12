@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261105-140854",
-      "format": "short",
-      "template": "caught",
-      "topic": "group projects",
-      "title": "Dex Got Caught Delegating His Group Project 😭",
-      "date": "2026-11-05 14:20"
-    },
-    {
       "id": "short_20261102-180715",
       "format": "short",
       "template": null,
@@ -959,6 +951,14 @@
       "topic": "going to the doctor",
       "title": "Dex Tries Faking His Doctor Exam With Coach Barry 😭",
       "date": "2026-12-12 18:14"
+    },
+    {
+      "id": "short_20261212-210814",
+      "format": "short",
+      "template": "caught",
+      "topic": "passport photo day",
+      "title": "Dex tried using a male model for his passport photo 😭",
+      "date": "2026-12-12 21:12"
     }
   ],
   "bank_used": [
