@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261104-181102",
-      "format": "short",
-      "template": "caught",
-      "topic": "finding out your crush likes you",
-      "title": "Dex got caught faking his own secret admirer letter 😭",
-      "date": "2026-11-04 18:15"
-    },
-    {
       "id": "short_20261104-211210",
       "format": "short",
       "template": "plot_twist",
@@ -959,6 +951,14 @@
       "topic": "types of people at a sleepover",
       "title": "Dex Turned His Living Room Sleepover Into A Scam 😭",
       "date": "2026-12-12 14:22"
+    },
+    {
+      "id": "long_20261212-170814",
+      "format": "long",
+      "template": "dex_types_episode",
+      "topic": "the self checkout",
+      "title": "Types of People at the Self-Checkout Line 😭",
+      "date": "2026-12-12 17:13"
     }
   ],
   "bank_used": [
