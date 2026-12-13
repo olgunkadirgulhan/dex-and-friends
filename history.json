@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261105-180909",
-      "format": "short",
-      "template": "caught",
-      "topic": "the last slice of pizza",
-      "title": "Dex gets banned from the kitchen forever 😭",
-      "date": "2026-11-05 18:15"
-    },
-    {
       "id": "short_20261105-203841",
       "format": "short",
       "template": "mom_logic",
@@ -959,6 +951,14 @@
       "topic": "group projects",
       "title": "Dex ruined our entire group project presentation 😭",
       "date": "2026-12-13 14:13"
+    },
+    {
+      "id": "short_20261213-180833",
+      "format": "short",
+      "template": "types_of_people",
+      "topic": "Mom helping with your homework",
+      "title": "Types of Moms Helping With Homework 😭",
+      "date": "2026-12-13 18:23"
     }
   ],
   "bank_used": [
