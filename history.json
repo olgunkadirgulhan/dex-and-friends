@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261102-180715",
-      "format": "short",
-      "template": null,
-      "topic": null,
-      "title": "Dex tries Big Tony's 'automated' mower and exploits Pip 😭",
-      "date": "2026-11-02 18:35"
-    },
-    {
       "id": "short_20261105-180909",
       "format": "short",
       "template": "caught",
@@ -959,6 +951,14 @@
       "topic": "passport photo day",
       "title": "Dex tried using a male model for his passport photo 😭",
       "date": "2026-12-12 21:12"
+    },
+    {
+      "id": "short_20261213-140825",
+      "format": "short",
+      "template": "rules_of",
+      "topic": "group projects",
+      "title": "Dex ruined our entire group project presentation 😭",
+      "date": "2026-12-13 14:13"
     }
   ],
   "bank_used": [
