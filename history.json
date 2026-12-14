@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261106-210758",
-      "format": "short",
-      "template": "plot_twist",
-      "topic": "a garage sale",
-      "title": "Dex Spent Fifty Bucks At Pip's Secret Garage Sale 😭",
-      "date": "2026-11-06 21:10"
-    },
-    {
       "id": "short_20261107-140808",
       "format": "short",
       "template": "sibling_war",
@@ -959,6 +951,14 @@
       "topic": "a video game",
       "title": "Dex Sold Pip's Video Game Loot For A Flaming Sword 😭",
       "date": "2026-12-14 18:13"
+    },
+    {
+      "id": "short_20261214-210823",
+      "format": "short",
+      "template": "expectation_reality",
+      "topic": "types of people at the gym",
+      "title": "Dex Learns Gym Expectations Never Match Reality 😭",
+      "date": "2026-12-14 21:16"
     }
   ],
   "bank_used": [
