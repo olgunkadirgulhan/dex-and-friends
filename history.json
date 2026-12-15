@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261107-191007",
-      "format": "short",
-      "template": "caught",
-      "topic": "Different types of people on Halloween",
-      "title": "Dex Sold Mom's Halloween Candy To Pip 😭",
-      "date": "2026-11-07 19:19"
-    },
-    {
       "id": "short_20261107-210759",
       "format": "short",
       "template": "plot_twist",
@@ -959,6 +951,14 @@
       "topic": "traffic",
       "title": "Dex Got Insane Road Rage In A Burger Drive-Thru 😭",
       "date": "2026-12-15 18:28"
+    },
+    {
+      "id": "short_20261215-210827",
+      "format": "short",
+      "template": "rules_of",
+      "topic": "a trivia night",
+      "title": "Unspoken Rules Of Trivia Night 😭",
+      "date": "2026-12-15 21:18"
     }
   ],
   "bank_used": [
