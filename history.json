@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "long_20261107-170809",
-      "format": "long",
-      "template": "dex_types_episode",
-      "topic": "the food truck",
-      "title": "Dex Ruined Mom's Minivan For A Fake Food Truck 😭",
-      "date": "2026-11-07 17:40"
-    },
-    {
       "id": "short_20261107-191007",
       "format": "short",
       "template": "caught",
@@ -959,6 +951,14 @@
       "topic": "online shopping",
       "title": "Dex Bought A Live Alligator On Mom's Credit Card 😭",
       "date": "2026-12-15 14:17"
+    },
+    {
+      "id": "short_20261215-180819",
+      "format": "short",
+      "template": "plot_twist",
+      "topic": "traffic",
+      "title": "Dex Got Insane Road Rage In A Burger Drive-Thru 😭",
+      "date": "2026-12-15 18:28"
     }
   ],
   "bank_used": [
