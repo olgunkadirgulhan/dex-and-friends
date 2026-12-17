@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261109-180907",
-      "format": "short",
-      "template": "plot_twist",
-      "topic": "Types of people at a sleepover",
-      "title": "Dex turned his sleepover into a premium networking event 😭",
-      "date": "2026-11-09 18:21"
-    },
-    {
       "id": "short_20261109-211605",
       "format": "short",
       "template": "sibling_war",
@@ -959,6 +951,14 @@
       "topic": "a work trip",
       "title": "Dex Fakes A Tokyo Business Trip To Dodge Chores 😭",
       "date": "2026-12-17 18:24"
+    },
+    {
+      "id": "short_20261217-210826",
+      "format": "short",
+      "template": "sibling_war",
+      "topic": "a power outage",
+      "title": "Pip Turned Our Power Outage Into An Illegal Business 😭",
+      "date": "2026-12-17 21:13"
     }
   ],
   "bank_used": [
