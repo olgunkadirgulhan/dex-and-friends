@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261109-140820",
-      "format": "short",
-      "template": "mom_logic",
-      "topic": "college",
-      "title": "Dex finds out why Mom's new house rules have a syllabus 😭",
-      "date": "2026-11-09 14:36"
-    },
-    {
       "id": "short_20261109-180907",
       "format": "short",
       "template": "plot_twist",
@@ -959,6 +951,14 @@
       "topic": "the dentist",
       "title": "Dex Discovers The Most Expensive Unspoken Dentist Rules 😭",
       "date": "2026-12-17 14:40"
+    },
+    {
+      "id": "short_20261217-180809",
+      "format": "short",
+      "template": "caught",
+      "topic": "a work trip",
+      "title": "Dex Fakes A Tokyo Business Trip To Dodge Chores 😭",
+      "date": "2026-12-17 18:24"
     }
   ],
   "bank_used": [
