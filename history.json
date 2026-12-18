@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261109-211605",
-      "format": "short",
-      "template": "sibling_war",
-      "topic": "Different types of people in school",
-      "title": "Dex trades his education for cafeteria gravy 😭",
-      "date": "2026-11-09 21:22"
-    },
-    {
       "id": "short_20261110-140803",
       "format": "short",
       "template": "plot_twist",
@@ -959,6 +951,14 @@
       "topic": "a power outage",
       "title": "Pip Turned Our Power Outage Into An Illegal Business 😭",
       "date": "2026-12-17 21:13"
+    },
+    {
+      "id": "short_20261218-141006",
+      "format": "short",
+      "template": "caught",
+      "topic": "running late for school",
+      "title": "Dex Fakes Severe Weather To Skip School 😭",
+      "date": "2026-12-18 14:41"
     }
   ],
   "bank_used": [
