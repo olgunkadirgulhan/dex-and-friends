@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261111-171033",
-      "format": "short",
-      "template": "rules_of",
-      "topic": "when your mom opens your mail",
-      "title": "Mama Rose opens Dex's mail and keeps his birthday check 😭",
-      "date": "2026-11-11 17:32"
-    },
-    {
       "id": "short_20261111-190800",
       "format": "short",
       "template": "types_of_people",
@@ -959,6 +951,14 @@
       "topic": "learning to drive",
       "title": "Dex And Pip's First Driving Lesson Ended In Total Disaster 😭",
       "date": "2026-12-19 14:10"
+    },
+    {
+      "id": "long_20261219-170806",
+      "format": "long",
+      "template": "dex_types_episode",
+      "topic": "cleaning the room",
+      "title": "Dex Used Extreme Shortcuts To Clean His Room 😭",
+      "date": "2026-12-19 17:34"
     }
   ],
   "bank_used": [
