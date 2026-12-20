@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261112-204550",
-      "format": "short",
-      "template": "caught",
-      "topic": "a lost phone",
-      "title": "Dex claims a 'migratory mime' stole his ringing phone 😭",
-      "date": "2026-11-12 20:56"
-    },
-    {
       "id": "short_20261113-141024",
       "format": "short",
       "template": "expectation_reality",
@@ -959,6 +951,14 @@
       "topic": "Mom finding your report card",
       "title": "Dex tried buying Pip's silence over a report card 😭",
       "date": "2026-12-20 17:45"
+    },
+    {
+      "id": "short_20261220-210824",
+      "format": "short",
+      "template": "mom_logic",
+      "topic": "a long flight",
+      "title": "Mama Rose Made An Insane Rule For Our Flight 😭",
+      "date": "2026-12-20 21:11"
     }
   ],
   "bank_used": [
