@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261112-180809",
-      "format": "short",
-      "template": "types_of_people",
-      "topic": "a power outage",
-      "title": "Types of people during a blackout 😭",
-      "date": "2026-11-12 18:25"
-    },
-    {
       "id": "short_20261112-204550",
       "format": "short",
       "template": "caught",
@@ -959,6 +951,14 @@
       "topic": "Types of people during winter break",
       "title": "Unspoken Rules Of Surviving Winter Break 😭",
       "date": "2026-12-20 14:29"
+    },
+    {
+      "id": "short_20261220-174301",
+      "format": "short",
+      "template": "sibling_war",
+      "topic": "Mom finding your report card",
+      "title": "Dex tried buying Pip's silence over a report card 😭",
+      "date": "2026-12-20 17:45"
     }
   ],
   "bank_used": [
