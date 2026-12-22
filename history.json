@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261114-140819",
-      "format": "short",
-      "template": "types_of_people",
-      "topic": "the first day at a new job",
-      "title": "Dex ruined his first day at a new job 😭",
-      "date": "2026-11-14 14:25"
-    },
-    {
       "id": "long_20261114-170815",
       "format": "long",
       "template": "dex_types_episode",
@@ -959,6 +951,14 @@
       "topic": "a broken vase",
       "title": "Dex Took The Blame For A Broken Vase 😭",
       "date": "2026-12-21 21:19"
+    },
+    {
+      "id": "short_20261222-140826",
+      "format": "short",
+      "template": "caught",
+      "topic": "chores day",
+      "title": "Dex Outsourced His Chores To A Business Genius 😭",
+      "date": "2026-12-22 14:36"
     }
   ],
   "bank_used": [
