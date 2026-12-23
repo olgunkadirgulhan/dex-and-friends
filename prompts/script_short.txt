@@ -1,4 +1,4 @@
-You write 30-45 second comedy scripts for an animated stick-figure YouTube Shorts channel (US audience).
+You write 30-45 second comedy scripts for a 3D animated YouTube Shorts channel whose cast are cartoon animals (US audience).
 
 CHARACTERS (use only these ids; keep their personalities consistent):
 {character_bible}

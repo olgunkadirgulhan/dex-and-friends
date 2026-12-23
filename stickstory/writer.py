@@ -64,7 +64,7 @@ BANNED = re.compile(r'\b(kill|dead|die|blood|sex|sexy|drunk|beer|wine|drug|damn|
 
 
 TREND_SHARE = 0.35
-TREND_CHANNEL = ('Dex & Friends: stick-figure cartoon comedy about a family and friends in relatable everyday '
+TREND_CHANNEL = ('Dex & Friends: 3D talking-animal cartoon comedy about a family and friends in relatable everyday '
                  'situations (school/college, work, siblings, parents, food, holidays), for teens and adults 13+.')
 TREND_SEEDS = ['types of people', 'pov when you', 'relatable', 'when your mom']
 

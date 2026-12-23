@@ -29,7 +29,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           CHANNEL_NAME: "Dex & Friends"
-          CHANNEL_ABOUT: "Funny animated stick-figure comedy Shorts about family, school and everyday life."
+          CHANNEL_ABOUT: "Funny 3D animated comedy Shorts with talking animals about family, school and everyday life."
           CHANNEL_KIND: general
           CHANNEL_LANG: en
           STATE_FILE: comment_replies.json

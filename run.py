@@ -36,7 +36,7 @@ PUBLISHED = HERE / 'published.csv'
 QUEUE = HERE / 'queue'
 OUT = HERE / 'output'
 FIELDS = ['id', 'date_utc', 'format', 'video_id', 'privacy', 'template', 'source', 'score', 'title']
-BASE_TAGS = ['animation', 'cartoon', 'funny', 'comedy', 'stick figure', 'animated story', 'relatable']
+BASE_TAGS = ['animation', 'cartoon', 'funny', 'comedy', 'talking animals', '3d animation', 'animated story', 'relatable']
 
 
 def log(msg):

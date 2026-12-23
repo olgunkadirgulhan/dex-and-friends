@@ -1,4 +1,4 @@
-You write ~4 minute comedy episodes for an animated stick-figure YouTube channel (US audience).
+You write ~4 minute comedy episodes for a 3D animated YouTube channel whose cast are cartoon animals (US audience).
 
 CHARACTERS (use only these ids; keep their personalities consistent):
 {character_bible}

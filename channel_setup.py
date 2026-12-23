@@ -35,7 +35,7 @@ Subscribe and tell us in the comments what Dex should get caught doing next! ðŸ‘
 
 #DexAndFriends #animation #comedy"""
 
-KEYWORDS = ('"Dex and Friends" animation "animated comedy" cartoon "stick figure" "stickman animation" '
+KEYWORDS = ('"Dex and Friends" animation "animated comedy" cartoon "3d animation" "talking animals" '
             '"funny animation" "animated story" "mom logic" "relatable comedy" "funny shorts" "family comedy" '
             '"school comedy" "expectation vs reality" "types of people" "plot twist" "cartoon shorts"')
 
