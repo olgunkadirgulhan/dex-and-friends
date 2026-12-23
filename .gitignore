@@ -5,3 +5,5 @@ client_secret*.json
 secrets*.env
 .env
 social/
+
+node_modules/

@@ -26,6 +26,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(HERE / 'studio3d'))
+import sahne  # noqa: E402  3D look (ENGINE3D=on)
 from stickstory import render, writer  # noqa: E402
 from stickstory.cast import CAST  # noqa: E402
 
@@ -176,7 +178,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     (out / 'script.json').write_text(json.dumps(sc, indent=2, ensure_ascii=False), encoding='utf-8')
     try:
-        mp4, dur = render.render(sc, out, preview_png=out / 'thumb.png')
+        mp4, dur = sahne.render(sc, out, 'en', out / 'thumb.png') or render.render(sc, out, preview_png=out / 'thumb.png')
     except Exception as e:
         traceback.print_exc(); gh_annotation('error', f'render failed: {e}'); raise SystemExit(1)
     title, desc, tags = metadata(sc)
