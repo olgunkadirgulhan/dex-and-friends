@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261115-180853",
-      "format": "short",
-      "template": "rules_of",
-      "topic": "Types of people at the gym",
-      "title": "Dex Breaks Every Unspoken Gym Rule 😭",
-      "date": "2026-11-15 18:32"
-    },
-    {
       "id": "short_20261115-210817",
       "format": "short",
       "template": "caught",
@@ -959,6 +951,14 @@
       "topic": "When mom helps with homework",
       "title": "Mom took Dex's math homework way too far 😭",
       "date": "2026-12-23 19:22"
+    },
+    {
+      "id": "short_20261223-210805",
+      "format": "short",
+      "template": "plot_twist",
+      "topic": "the self checkout",
+      "title": "Big Tony gets charged a fee for scanning his own groceries 😭",
+      "date": "2026-12-23 23:17"
     }
   ],
   "bank_used": [
