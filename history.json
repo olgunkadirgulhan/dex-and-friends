@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261116-140822",
-      "format": "short",
-      "template": "rules_of",
-      "topic": "traffic",
-      "title": "Unspoken rules of traffic that Dex strictly follows 🚗",
-      "date": "2026-11-16 14:34"
-    },
-    {
       "id": "short_20261116-180820",
       "format": "short",
       "template": "caught",
@@ -959,6 +951,14 @@
       "topic": "the first day at a new job",
       "title": "Dex lied about his fancy new job on day one 😭",
       "date": "2026-12-24 17:07"
+    },
+    {
+      "id": "short_20261224-180823",
+      "format": "short",
+      "template": "plot_twist",
+      "topic": "passport photo day",
+      "title": "Dex Tried Posing Like A Billionaire For His Passport Photo 😭",
+      "date": "2026-12-24 20:50"
     }
   ],
   "bank_used": [
