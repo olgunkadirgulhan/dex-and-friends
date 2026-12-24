@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "short_20261115-210817",
-      "format": "short",
-      "template": "caught",
-      "topic": "a performance review",
-      "title": "Dex's Fake Job Performance Review Backfires 😭",
-      "date": "2026-11-15 21:11"
-    },
-    {
       "id": "short_20261116-140822",
       "format": "short",
       "template": "rules_of",
@@ -959,6 +951,14 @@
       "topic": "the self checkout",
       "title": "Big Tony gets charged a fee for scanning his own groceries 😭",
       "date": "2026-12-23 23:17"
+    },
+    {
+      "id": "short_20261224-140808",
+      "format": "short",
+      "template": "caught",
+      "topic": "the first day at a new job",
+      "title": "Dex lied about his fancy new job on day one 😭",
+      "date": "2026-12-24 17:07"
     }
   ],
   "bank_used": [
